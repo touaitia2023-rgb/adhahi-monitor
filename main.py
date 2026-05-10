@@ -3,7 +3,7 @@ import time
 from telegram import Bot
 
 TOKEN = "8236881755:AAEzhCvnFLRp_P9OfRVSvGo3xKK_YQWuZmE"
-CHAT_ID = "CHAT_ID_HERE"
+CHAT_ID = "6190226797"
 
 bot = Bot(token=TOKEN)
 
